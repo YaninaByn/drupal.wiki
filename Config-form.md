@@ -1,3 +1,21 @@
+.info.yml
+```
+configure: authorization.smtp_settings
+```
+
+
+.routing.yml
+```
+authorization.smtp_settings:
+  path: '/admin/config/smtp'
+  defaults:
+    _form: '\Drupal\authorization\Form\SMTPForm'
+    _title: 'Configure your SMTP settings here'
+  requirements:
+    _permission: 'administer site configuration'
+```
+
+
 ```java
 <?php
 
